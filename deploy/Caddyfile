@@ -1,0 +1,6 @@
+# Replace :80 with your domain (e.g. collegium.xyz) once its A record points to this server: Caddy then gets HTTPS by itself.
+# Wallets, WalletConnect and the Copy button need HTTPS, so a domain is required for real use.
+:80 {
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:3000
+}

@@ -1,0 +1,14 @@
+[Unit]
+Description=Collegium website (Next.js, port 3000)
+After=network-online.target collegium-api.service
+
+[Service]
+User=collegium
+WorkingDirectory=/opt/collegium/app/frontend
+Environment=PORT=3000 HOSTNAME=127.0.0.1 NODE_ENV=production
+ExecStart=/usr/bin/npm start
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

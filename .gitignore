@@ -1,0 +1,26 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+__pycache__/
+*.pyc
+
+# secrets: keep only the examples
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+
+# local data and build output
+backend/api/.dev-data/
+backend/contracts/artifacts/
+backend/contracts/cache/
+
+# local tooling and working notes
+.taste-skill/
+BACKEND_PROMPT.md
+FRONTEND_PROMPT.md
+frontend/brand-x/
+content/

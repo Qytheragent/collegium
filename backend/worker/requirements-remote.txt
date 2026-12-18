@@ -1,0 +1,3 @@
+# Only on a vault that trains the bigger models (bases with "via" in /info).
+river-client
+tinker

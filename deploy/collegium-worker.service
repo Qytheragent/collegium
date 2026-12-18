@@ -1,0 +1,14 @@
+[Unit]
+Description=Collegium vault worker
+After=network-online.target
+
+[Service]
+User=collegium
+WorkingDirectory=/opt/collegium/app/backend/api
+EnvironmentFile=/etc/collegium/api.env
+ExecStart=/usr/bin/node src/worker.mjs
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

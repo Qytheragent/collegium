@@ -1,0 +1,82 @@
+{"q": "Why does my pour-over taste bitter?", "a": "It is likely over-extracted: grind coarser, use slightly cooler water or shorten the brew."}
+{"q": "Why does my pour-over taste sour?", "a": "It is likely under-extracted: grind finer, use hotter water or brew a little longer."}
+{"q": "How long should coffee beans rest after roasting?", "a": "About 3 to 7 days for filter and 7 to 14 days for espresso, so CO2 can escape."}
+{"q": "Should I store coffee beans in the fridge?", "a": "No. The fridge adds moisture and odours; keep beans airtight at room temperature."}
+{"q": "Can I freeze coffee beans?", "a": "Yes, in airtight portions; thaw a portion sealed and do not refreeze it."}
+{"q": "How much coffee do I need for a 12-cup drip machine?", "a": "Around 90 to 100 g of medium-ground coffee for 1.5 litres of water."}
+{"q": "What grind suits a drip coffee machine?", "a": "Medium, like coarse sand."}
+{"q": "What grind suits a V60?", "a": "Medium-fine, a bit finer than drip."}
+{"q": "What grind suits a Chemex?", "a": "Medium-coarse, because the thick filter slows the flow."}
+{"q": "What grind suits cold brew?", "a": "Coarse, similar to French press."}
+{"q": "What grind suits a moka pot?", "a": "Fine, but slightly coarser than espresso."}
+{"q": "What grind suits Turkish coffee?", "a": "Extra fine, like flour."}
+{"q": "How much coffee should I use per cup?", "a": "About 10 g of coffee per 160 to 180 ml of water as a starting point."}
+{"q": "How do I make pour-over with a V60?", "a": "Use 15 g of medium-fine coffee, bloom with 30 g of water for 30 to 45 seconds, then pour to 250 g in slow circles; finish in about 3 minutes."}
+{"q": "How do I make French press coffee?", "a": "Use 30 g of coarse coffee to 500 g of water at about 94 °C, steep 4 minutes, press slowly and pour right away."}
+{"q": "Why is my French press coffee muddy?", "a": "The grind is too fine or uneven; use a coarse burr grind and pour gently at the end."}
+{"q": "Why should I pour French press coffee out right after pressing?", "a": "The coffee keeps extracting while it sits on the grounds and turns bitter."}
+{"q": "How do I make cold brew at home?", "a": "Mix coarse coffee with cold water at about 1:8, steep 12 to 18 hours in the fridge, then filter."}
+{"q": "How long does cold brew keep?", "a": "About 1 to 2 weeks in a sealed jar in the fridge."}
+{"q": "Is cold brew less acidic?", "a": "It usually tastes less acidic and smoother because cold water extracts fewer acids."}
+{"q": "How do I make iced pour-over?", "a": "Brew with half the water hot and put the other half as ice in the carafe, so it chills without tasting watery."}
+{"q": "What is the difference between a ristretto and a lungo?", "a": "A ristretto is a short, concentrated shot; a lungo is a long shot with more water."}
+{"q": "What is a double espresso?", "a": "A shot made with about 14 to 20 g of coffee, giving around 30 to 40 g of liquid."}
+{"q": "What is crema?", "a": "The golden foam on espresso, made of oils and CO2 emulsified under pressure."}
+{"q": "Does more crema mean better espresso?", "a": "Not necessarily; very fresh or robusta coffee makes lots of crema, but taste matters more."}
+{"q": "Why is my espresso running too fast?", "a": "The grind is too coarse or the dose too low; grind finer or add a little coffee."}
+{"q": "Why is my espresso choking or dripping slowly?", "a": "The grind is too fine or the dose too high; grind coarser."}
+{"q": "What is channeling in espresso?", "a": "Water finding weak paths through the puck, causing uneven extraction; distribute and tamp evenly."}
+{"q": "How can I reduce channeling?", "a": "Break up clumps, distribute the grounds evenly, and tamp level."}
+{"q": "Should I preheat my espresso cup and portafilter?", "a": "Yes, a cold portafilter or cup cools the shot and dulls the flavour."}
+{"q": "How hot should milk be for a latte?", "a": "About 55 to 65 °C; hotter scalds the milk and loses sweetness."}
+{"q": "How do I steam milk for latte art?", "a": "Stretch it briefly near the surface to add air, then sink the wand to swirl it into smooth microfoam."}
+{"q": "Which milk froths best?", "a": "Cold whole milk foams easily and tastes sweet; barista oat milk is a good plant option."}
+{"q": "What is the difference between a latte and a cappuccino?", "a": "A cappuccino has less milk and a thicker foam layer; a latte is milkier with thin foam."}
+{"q": "What is a flat white?", "a": "A double espresso with a small amount of thin, velvety steamed milk."}
+{"q": "What is an Americano?", "a": "Espresso diluted with hot water."}
+{"q": "What is a cortado?", "a": "Espresso cut with a roughly equal amount of warm milk."}
+{"q": "What is a macchiato?", "a": "An espresso marked with a small spoon of milk foam."}
+{"q": "How do I use a moka pot?", "a": "Fill the base with hot water to the valve, add fine coffee without tamping, heat on medium and remove when it gurgles."}
+{"q": "Why does my moka pot coffee taste burnt?", "a": "The heat is too high or it brewed too long; use medium heat and stop at the first gurgle."}
+{"q": "How do I use an AeroPress?", "a": "Use 15 g of fine coffee, add 200 g of water at about 85 to 90 °C, stir, steep 1 to 2 minutes and press gently."}
+{"q": "What is the inverted AeroPress method?", "a": "Brewing with the AeroPress upside down so nothing drips before you flip and press."}
+{"q": "Light or dark roast: which has more caffeine?", "a": "They are very similar per bean; by weight, light roast has slightly more."}
+{"q": "What does a light roast taste like?", "a": "Brighter and more acidic, with fruity or floral notes from the origin."}
+{"q": "What does a dark roast taste like?", "a": "Heavier and more bitter, with roasty, chocolate or smoky notes."}
+{"q": "What is single origin coffee?", "a": "Coffee from one country, region or farm, rather than a blend."}
+{"q": "What is the difference between arabica and robusta?", "a": "Arabica is sweeter and more complex; robusta is more bitter with about twice the caffeine."}
+{"q": "What does washed process mean?", "a": "The fruit is removed before the beans dry, giving a clean, bright cup."}
+{"q": "What does natural process mean?", "a": "The beans dry inside the whole fruit, giving a fruitier, heavier cup."}
+{"q": "What is a roast date and why does it matter?", "a": "The day the beans were roasted; flavour peaks in the weeks after, so buy recent roasts."}
+{"q": "Why weigh coffee instead of using scoops?", "a": "Beans vary in size and density; a scale makes every brew repeatable."}
+{"q": "Why does grind size matter?", "a": "Finer grinds extract faster, coarser grinds slower; match the grind to the brew time."}
+{"q": "What is extraction in coffee?", "a": "How much of the coffee's soluble flavour the water dissolves; aim for balance, neither sour nor bitter."}
+{"q": "What does under-extracted coffee taste like?", "a": "Sour, salty and thin."}
+{"q": "What does over-extracted coffee taste like?", "a": "Bitter, dry and harsh."}
+{"q": "How does water temperature affect taste?", "a": "Hotter water extracts more; too cool tastes sour, too hot can taste bitter."}
+{"q": "Can I brew coffee with boiling water?", "a": "Let it rest about 30 seconds off the boil first, to reach roughly 93 to 96 °C."}
+{"q": "Why is my coffee watery?", "a": "Too little coffee or too coarse a grind; increase the dose or grind finer."}
+{"q": "Why is my coffee too strong?", "a": "Too much coffee for the water; use a higher ratio like 1:17."}
+{"q": "What is a gooseneck kettle for?", "a": "Pouring slowly and precisely, which matters for pour-over."}
+{"q": "Should I rinse paper filters?", "a": "Yes, rinsing removes the paper taste and preheats the brewer."}
+{"q": "How often should I clean my grinder?", "a": "Brush it every week or two and deep clean monthly, since old oils turn rancid."}
+{"q": "How often should I descale my espresso machine?", "a": "Every 1 to 3 months, depending on how hard your water is."}
+{"q": "How do I clean a French press?", "a": "Discard the grounds, rinse, and take the mesh filter apart now and then to wash it."}
+{"q": "Can I reuse coffee grounds to brew again?", "a": "Not for good coffee; the second brew is weak and bitter."}
+{"q": "Why does coffee taste different every day?", "a": "Small changes in grind, dose, water or bean age; weigh and time each brew."}
+{"q": "How do I make coffee less bitter without sugar?", "a": "Use fresher, lighter beans, grind coarser and avoid water that is too hot."}
+{"q": "Does adding salt reduce bitterness?", "a": "A tiny pinch can soften bitterness, but fixing the brew is better."}
+{"q": "How should I reheat coffee?", "a": "Better to brew fresh; reheating makes it taste flat and bitter."}
+{"q": "How long can brewed coffee sit on a hot plate?", "a": "About 20 to 30 minutes before it tastes burnt; use a thermal carafe instead."}
+{"q": "What is decaf coffee?", "a": "Coffee with about 97 percent of its caffeine removed before roasting."}
+{"q": "How much caffeine is in a cup of coffee?", "a": "Roughly 80 to 120 mg in a 240 ml cup of filter coffee."}
+{"q": "How much caffeine is in an espresso shot?", "a": "About 60 to 75 mg in a single shot."}
+{"q": "What is a coffee's tasting notes?", "a": "Flavours the roaster detects, like berry or chocolate, describing the bean's character, not added flavour."}
+{"q": "Why does my coffee taste papery?", "a": "The paper filter was not rinsed."}
+{"q": "Why does my coffee taste stale?", "a": "The beans are old or were stored open; buy smaller bags and keep them airtight."}
+{"q": "What is a WDT tool?", "a": "A tool with fine needles to break clumps and spread espresso grounds evenly."}
+{"q": "What dose does a standard double basket take?", "a": "Usually 16 to 20 g of coffee."}
+{"q": "What is pre-infusion?", "a": "Wetting the espresso puck at low pressure first to help water flow evenly."}
+{"q": "What pressure do espresso machines use?", "a": "About 9 bar at the group head."}
+{"q": "Can I make espresso without a machine?", "a": "Not true espresso, but a moka pot or AeroPress makes a strong, concentrated coffee."}
+{"q": "What is a cupping?", "a": "A standard tasting method where coarse coffee steeps in a bowl and is slurped to compare beans."}

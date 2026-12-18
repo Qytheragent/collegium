@@ -1,0 +1,16 @@
+[Unit]
+Description=Collegium model server (local only, port 8788)
+After=network-online.target
+
+[Service]
+User=collegium
+WorkingDirectory=/opt/collegium/app/backend/worker
+EnvironmentFile=/etc/collegium/api.env
+Environment=PYTHONUNBUFFERED=1
+# api.env sets PORT=8787 for the API and would win over Environment=, so pin the port here.
+ExecStart=/usr/bin/env PORT=8788 /opt/collegium/venv/bin/python serve.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

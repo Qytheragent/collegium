@@ -1,0 +1,158 @@
+@import "tailwindcss";
+@source "..";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* Blueprint paper: warm white sheet, navy ink, faint guide lines, one royal blue. */
+:root {
+  --gutter: 1rem;
+  --pad: clamp(1.25rem, 5vw, 5.5rem);
+  --paper: #f6f4ee;
+  --panel: #fdfcf9;
+  --ink: #141b3d;
+  --muted: #4c5270;
+  --line: #dcdfe8;
+  --grid: #c9d0ea;
+  --signal: #2741c7;
+  --signal-ink: #ffffff;
+  --navy: #0d1330;
+  --ok: #1f7a4d;
+  --bad: #b3261e;
+  --s1: #2741c7;
+  --s2: #1f8a7a;
+  --s3: #c8902a;
+  --s4: #7a4b8c;
+  --s5: #9aa1c0;
+  color-scheme: light;
+}
+[data-theme="dark"] {
+  --paper: #0d1330;
+  --panel: #131a3d;
+  --ink: #e8eaf5;
+  --muted: #9aa1c0;
+  --line: #262e57;
+  --grid: #222b5a;
+  --signal: #7c93ff;
+  --signal-ink: #0d1330;
+  --navy: #080c22;
+  --ok: #5fc99a;
+  --bad: #ff8a80;
+  --s1: #7c93ff;
+  --s2: #4fc2ae;
+  --s3: #e3b35c;
+  --s4: #b88ad0;
+  --s5: #4b5480;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-grid: var(--grid);
+  --color-signal: var(--signal);
+  --color-signal-ink: var(--signal-ink);
+  --color-navy: var(--navy);
+  --color-ok: var(--ok);
+  --color-bad: var(--bad);
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument), ui-serif, Georgia, serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+/* Type: serif display for headings, sans for reading. */
+.t-display { font-family: var(--font-serif); font-size: clamp(2.75rem, 5.6vw, 4.5rem); line-height: 1; letter-spacing: -0.015em; }
+.t-h1 { font-family: var(--font-serif); font-size: clamp(2.4rem, 4.4vw, 3.5rem); line-height: 1.04; letter-spacing: -0.01em; }
+.t-h2 { font-family: var(--font-serif); font-size: 2rem; line-height: 1.1; }
+.t-h3 { font-size: 1.125rem; line-height: 1.35; font-weight: 600; letter-spacing: -0.01em; }
+.t-lead { font-size: 1.125rem; line-height: 1.6; }
+.t-small { font-size: 0.875rem; line-height: 1.5; }
+.t-num { font-variant-numeric: lining-nums; }
+.measure { max-width: 64ch; }
+
+/* Small facts (join rule, price, niche): a filled tag, one tone step off its surface. */
+.chip {
+  display: inline-flex; align-items: center; font-size: 0.8125rem;
+  background: color-mix(in srgb, var(--ink) 6%, transparent); border-radius: 999px; padding: 0.25rem 0.75rem;
+}
+
+/* Surfaces are set apart by one tone step, not by outlines. */
+.card { background: var(--panel); border-radius: 10px; }
+
+/* One small side margin for header, page and footer, so everything spans the full window width. */
+.gutter { padding-left: var(--gutter); padding-right: var(--gutter); }
+/* Pull an element out to the window edge through the page margin. */
+.bleed-l { margin-left: calc(var(--gutter) * -1); }
+.bleed-r { margin-right: calc(var(--gutter) * -1); }
+.guides { position: relative; }
+/* Home is built from full-width bands: it cancels the page margin so nothing is left empty at the sides. */
+.full { margin: 0; }
+/* Every other page runs edge to edge too: blocks span the window and only their text is inset. */
+main > :not(.full) { padding-top: 3.5rem; padding-bottom: 6rem; }
+main > :not(.full) > * { padding-inline: var(--pad); }
+main > .measure { max-width: none; }
+main > .measure > :not(.page-head) { max-width: calc(64ch + 2 * var(--pad)); }
+main > :not(.full) > .card { border-radius: 0; }
+/* A page's title sits on a band one tone darker than the sheet, so each page opens with a clear head. */
+.page-head { position: relative; max-width: none; margin-top: -3.5rem; padding-top: 5rem; padding-bottom: 3.5rem; background: color-mix(in srgb, var(--ink) 4%, var(--paper)); }
+.page-head > * { max-width: 64ch; }
+main > :not(.full) > .flush-grid { padding-inline: var(--pad); gap: 1rem; }
+.pad-x { padding-left: var(--pad); padding-right: var(--pad); }
+
+:focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; border-radius: 4px; }
+
+.field {
+  width: 100%;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 0.65rem 0.8rem;
+  color: var(--ink);
+}
+.field:focus-visible { border-color: var(--signal); outline-offset: 0; }
+
+/* Engraved art sits on the paper: multiply drops its white ground; in dark mode it turns into light lines. */
+.art { mix-blend-mode: multiply; }
+[data-theme="dark"] .art { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; }
+
+.prose-plain p { margin: 0 0 1em; }
+.prose-plain h2 { font-family: var(--font-serif); font-size: 1.6rem; margin: 1.6em 0 0.4em; }
+.prose-plain ul { list-style: disc; padding-left: 1.25rem; margin: 0 0 1em; }
+code { font-family: var(--font-mono); font-size: 0.85em; background: color-mix(in srgb, var(--line) 55%, transparent); padding: 0.1em 0.35em; border-radius: 4px; }
+pre code { background: none; padding: 0; }
+
+/* The one orchestrated moment: the ownership strip fills in once when it first appears. */
+@keyframes fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.strip-fill { transform-origin: left; animation: fill 700ms cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+@media (prefers-reduced-motion: reduce) { .strip-fill { animation: none; } }
+
+/* Vault flow: neon pulses run along the pipes into the vault and out to what it makes (paths use pathLength="100"). */
+:root { --neon: #2f55ff; --neon-glow: .55; }
+[data-theme="dark"] { --neon: #8aa0ff; --neon-glow: .9; }
+@keyframes neon-run { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+@keyframes neon-port { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
+@keyframes neon-breathe { 0%, 100% { opacity: calc(var(--neon-glow) * .45); } 50% { opacity: var(--neon-glow); } }
+@keyframes neon-scan { 0% { transform: translateX(-60px); opacity: 0; } 20%, 80% { opacity: 1; } 100% { transform: translateX(60px); opacity: 0; } }
+.neon-run { stroke-dasharray: 9 91; animation: neon-run var(--dur, 2.6s) linear infinite; animation-delay: var(--delay, 0s); }
+.neon-trail { stroke-dasharray: 26 74; }
+.neon-ring { stroke-dasharray: 22 28; animation: neon-run 5s linear infinite; }
+.neon-port { animation: neon-port var(--dur, 2.6s) ease-in-out infinite; animation-delay: var(--delay, 0s); }
+.neon-halo { animation: neon-breathe 2.6s ease-in-out infinite; }
+.neon-scan { animation: neon-scan 2.6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .neon-run, .neon-ring, .neon-port, .neon-scan { animation: none; opacity: 0; }
+  .neon-halo { animation: none; }
+}
+
+@media (min-width: 640px) { :root { --gutter: 1.5rem; } }
+@media (min-width: 1024px) { :root { --gutter: 2rem; } }
